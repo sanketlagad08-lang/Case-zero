@@ -1,0 +1,373 @@
+{
+  "boltSlidesVersion": 1,
+  "boltSlidesId": "11011050-f9d6-4d43-8a9e-3e43af51bbaf",
+  "deck": {
+    "title": "CASE ZERO — The Unknown Investigator",
+    "transition": "fade",
+    "font": "space",
+    "accent": "#E0A82E"
+  },
+  "slides": [
+    {
+      "id": "s1",
+      "position": 0,
+      "layout": "cover",
+      "props": {
+        "kicker": "Game Concept & Development Plan · Version 1.0",
+        "title": "CASE ==ZERO==",
+        "subtitle": "The Unknown Investigator — a detective game where every clue matters and every answer must be earned.",
+        "foot": "17 December 2026 · Working blueprint"
+      },
+      "background": { "type": "color", "color": "var(--bg)" },
+      "animation": "cascade",
+      "transition": null,
+      "nav": null,
+      "notes": "Set the tone: this is a working blueprint, not a finished spec. The goal today is agreement on the plan, not a feature tour.",
+      "status": "none"
+    },
+    {
+      "id": "s2",
+      "position": 1,
+      "layout": "statement",
+      "props": {
+        "kicker": "The core promise",
+        "title": "Players feel like an investigator who discovers ==what actually happened==.",
+        "body": "Every important conclusion is supported by evidence available in the case. The game rewards observation, logic, and evidence quality — never random clicking or picking the most suspicious person."
+      },
+      "background": { "type": "color", "color": "var(--bg)" },
+      "animation": "cascade",
+      "transition": null,
+      "nav": null,
+      "notes": "Land the thesis. If the player can win by guessing, the game has failed — this one sentence governs every system that follows.",
+      "status": "none"
+    },
+    {
+      "id": "s3",
+      "position": 2,
+      "layout": "agenda",
+      "props": {
+        "kicker": "Blueprint",
+        "title": "What this plan covers.",
+        "items": [
+          { "title": "Identity & story foundation", "hint": "Daniel Reed case" },
+          { "title": "Investigation loop & evidence systems" },
+          { "title": "Fairness by design", "hint": "Red herrings, difficulty" },
+          { "title": "Multiplayer & custom mysteries", "hint": "Later phases" },
+          { "title": "MVP, roadmap & next steps" }
+        ]
+      },
+      "background": { "type": "color", "color": "var(--bg)" },
+      "animation": "cascade",
+      "transition": null,
+      "nav": null,
+      "notes": "Preview the arc. Emphasize the order: single-player case first, multiplayer and creator tools only after the core loop works.",
+      "status": "none"
+    },
+    {
+      "id": "s4",
+      "position": 3,
+      "layout": "pillars",
+      "props": {
+        "title": "Four principles the game is built on.",
+        "items": [
+          { "title": "Evidence-backed answers", "body": "Clues have context and a defined role in the solution — not drama for drama's sake." },
+          { "title": "Fair red herrings", "body": "Misleading leads are plausible but explainable, never requiring unknowable facts." },
+          { "title": "Theories before confirmation", "body": "Players can form a theory before the game reveals the truth." },
+          { "title": "Reasoning complexity", "body": "Difficulty rises through logic demands, not by adding more objects and suspects." }
+        ]
+      },
+      "background": { "type": "color", "color": "var(--bg)" },
+      "animation": "cascade",
+      "transition": null,
+      "nav": null,
+      "notes": "These four lines are the answer to most future design arguments. Wrong accusations have consequences, but the debrief must explain why the conclusion was weak.",
+      "status": "none"
+    },
+    {
+      "id": "s5",
+      "position": 4,
+      "layout": "section",
+      "props": {
+        "n": 1,
+        "kicker": "Story foundation",
+        "title": "The Disappearance — the Daniel Reed case."
+      },
+      "background": { "type": "color", "color": "var(--bg)" },
+      "animation": "cascade",
+      "transition": "zoom",
+      "nav": null,
+      "notes": "First case: a missing person. The player, a new investigator at an independent agency, searches his apartment. Alex Morgan is a temporary name only. CASE ZERO is its own game — SHADOW NETWORK is a separate future concept and stays out of this project.",
+      "status": "none"
+    },
+    {
+      "id": "s6",
+      "position": 5,
+      "layout": "timeline",
+      "props": {
+        "kicker": "Case chapters",
+        "title": "Five chapters, one clean arc.",
+        "items": [
+          { "time": "Ch. 1", "title": "The Disappearance", "body": "Introduce the case; teach scene inspection." },
+          { "time": "Ch. 2", "title": "The Silent Witness", "body": "Use witness statements; find inconsistencies." },
+          { "time": "Ch. 3", "title": "Digital Footprint", "body": "Examine devices, messages, files, timelines." },
+          { "time": "Ch. 4", "title": "The Hidden Connection", "body": "Link people, places, and evidence." },
+          { "time": "Ch. 5", "title": "The Final Truth", "body": "Present a theory and resolve the case." }
+        ]
+      },
+      "background": { "type": "color", "color": "var(--bg)" },
+      "animation": "cascade",
+      "transition": null,
+      "nav": null,
+      "notes": "Candidate opening clues: broken phone, laptop with fictional files, ambiguous photograph, torn paper, a fingerprint, and the email line 'THE PROJECT IS NOT SAFE ANYMORE.' Each must earn its place in the solution. Leave one unanswered question to motivate the next case.",
+      "status": "none"
+    },
+    {
+      "id": "s7",
+      "position": 6,
+      "layout": "steps",
+      "props": {
+        "kicker": "Core loop",
+        "title": "From briefing to justified conclusion.",
+        "items": [
+          { "title": "Brief & travel", "body": "Receive the case briefing and inspect the location." },
+          { "title": "Collect", "body": "Find objects and gather evidence with the right interaction." },
+          { "title": "Examine", "body": "Study evidence closely; review digital traces and records." },
+          { "title": "Interview", "body": "Question suspects and compare statements against facts." },
+          { "title": "Connect", "body": "Link evidence on the board; build a theory." },
+          { "title": "Conclude", "body": "Submit the case conclusion and get a full debrief." }
+        ]
+      },
+      "background": { "type": "color", "color": "var(--bg)" },
+      "animation": "cascade",
+      "transition": null,
+      "nav": null,
+      "notes": "Tools: camera, flashlight, magnifier, evidence kit, laptop, recorder, journal. Prototype starts with just inspect, collect, journal, and evidence review — every tool must have a meaningful function before it ships.",
+      "status": "none"
+    },
+    {
+      "id": "s8",
+      "position": 7,
+      "layout": "table",
+      "props": {
+        "kicker": "Evidence systems",
+        "title": "Five categories of evidence.",
+        "columns": ["Category", "Examples", "Gameplay purpose"],
+        "rows": [
+          ["Physical", "Broken objects, torn notes, fingerprints", "Inspect, photograph, collect, compare"],
+          ["Digital", "Emails, files, messages, call history", "Find relationships, timestamps, contradictions"],
+          ["Testimonial", "Witness and suspect statements", "Check statements against verified evidence"],
+          ["Environmental", "Room condition, signs of entry", "Reconstruct events and movement"],
+          ["Timeline", "Events, sightings, calls", "Test whether statements are possible"]
+        ],
+        "caption": "Every important clue is typed as direct, supporting, context, red herring, or optional detail."
+      },
+      "background": { "type": "color", "color": "var(--bg)" },
+      "animation": "cascade",
+      "transition": null,
+      "nav": null,
+      "notes": "The evidence board lets players connect cards — 'contradicts', 'same time', 'located at' — and the game validates meaningful deductions instead of accepting any random line.",
+      "status": "none"
+    },
+    {
+      "id": "s9",
+      "position": 8,
+      "layout": "contrast",
+      "props": {
+        "kicker": "Fairness by design",
+        "title": "What weak mysteries do — and what we do instead.",
+        "left": {
+          "label": "Avoid",
+          "title": "The weak mystery",
+          "points": [
+            "Glowing clues with no context",
+            "Fake leads that need unknowable facts",
+            "Difficulty = more objects, more suspects",
+            "Suspicious-acting suspects everywhere",
+            "Unrestricted AI conversations"
+          ]
+        },
+        "right": {
+          "label": "Build",
+          "title": "CASE ZERO",
+          "points": [
+            "Clues that matter to the solution",
+            "Red herrings that are explainable",
+            "Difficulty from reasoning complexity",
+            "Ordinary, believable suspects too",
+            "Authored dialogue with contradiction points"
+          ]
+        }
+      },
+      "background": { "type": "color", "color": "var(--bg)" },
+      "animation": "cascade",
+      "transition": null,
+      "nav": null,
+      "notes": "After the case ends, the debrief explains why each red herring was misleading. Digital investigation is fully fictional and sandboxed — no real hacking or account access.",
+      "status": "none"
+    },
+    {
+      "id": "s10",
+      "position": 9,
+      "layout": "bigNumber",
+      "props": {
+        "kicker": "Case outcomes",
+        "value": "4",
+        "caption": "endings — true conclusion, wrong accusation, incomplete investigation, and a hidden ending",
+        "foot": "Graded S–D on evidence accuracy, clue coverage, and reasoning quality"
+      },
+      "background": { "type": "color", "color": "var(--bg)" },
+      "animation": "cascade",
+      "transition": null,
+      "nav": null,
+      "notes": "Speed never outweighs correctness: time counts only where it is part of the challenge. Reputation unlocks harder cases and tools — never essential story hidden behind grinding.",
+      "status": "none"
+    },
+    {
+      "id": "s11",
+      "position": 10,
+      "layout": "section",
+      "props": {
+        "n": 2,
+        "kicker": "After single-player works",
+        "title": "Multiplayer & friend-created mysteries."
+      },
+      "background": { "type": "color", "color": "var(--bg)" },
+      "animation": "cascade",
+      "transition": "zoom",
+      "nav": null,
+      "notes": "All multiplayer modes are later phases. Co-op first, then competitive, then private rooms and turn-by-turn challenges — never all at once.",
+      "status": "none"
+    },
+    {
+      "id": "s12",
+      "position": 11,
+      "layout": "table",
+      "props": {
+        "kicker": "Modes",
+        "title": "Multiplayer ships in phases.",
+        "columns": ["Mode", "How it works", "Status"],
+        "rows": [
+          ["Cooperative", "Friends split tasks and share one joint theory", "Later — after SP systems"],
+          ["Competitive", "Same standardized case; accuracy over speed", "Later — ranked, validated"],
+          ["Private room", "Host creates a room code; friends join", "Planned feature"],
+          ["Turn-by-turn", "Players alternate creator and investigator", "Planned custom mode"]
+        ],
+        "caption": "Competitive fairness: identical case version, clue placement, and rules for every player; time is only a tie-breaker."
+      },
+      "background": { "type": "color", "color": "var(--bg)" },
+      "animation": "cascade",
+      "transition": null,
+      "nav": null,
+      "notes": "The first online version keeps a small player limit and few supported modes. Ranked results are verified server-side — never trusted to a player's client.",
+      "status": "none"
+    },
+    {
+      "id": "s13",
+      "position": 12,
+      "layout": "pillars",
+      "props": {
+        "title": "Friend-created cases need hard fairness rules.",
+        "items": [
+          { "title": "Locked solution", "body": "Host sets the truth before the round; then clues, culprit, and answers freeze." },
+          { "title": "No host-only leaks", "body": "Investigators never see host information; required clues stay reachable in approved zones." },
+          { "title": "Validated scenarios", "body": "The system verifies at least one valid solution; hosts get a preview test mode first." },
+          { "title": "Custom stays unranked", "body": "Friend-created cases never touch global ranked points until validation is proven." }
+        ]
+      },
+      "background": { "type": "color", "color": "var(--bg)" },
+      "animation": "cascade",
+      "transition": null,
+      "nav": null,
+      "notes": "Creation comes in two stages: Stage A is a Scene Builder on prepared maps; Stage B is a full mystery creator. Recommendation: A first, then B — still awaiting user confirmation.",
+      "status": "none"
+    },
+    {
+      "id": "s14",
+      "position": 13,
+      "layout": "table",
+      "props": {
+        "kicker": "Scope discipline",
+        "title": "The MVP proves the loop is fun.",
+        "columns": ["Component", "Minimum scope"],
+        "rows": [
+          ["Environment", "One office + one apartment scene"],
+          ["Case", "One missing-person case: Daniel Reed"],
+          ["Characters", "Three suspects or interviewable characters"],
+          ["Evidence", "5–10 meaningful clues, a few optional"],
+          ["Interrogation", "One interview with one evidence-based contradiction"],
+          ["Endings", "Correct conclusion + incorrect/incomplete"],
+          ["Language", "English prototype; Hindi localization as a milestone"]
+        ],
+        "filled": true,
+        "caption": "Success test: can a new player understand the objective, make a real deduction, and explain why the answer is right?"
+      },
+      "background": { "type": "color", "color": "var(--bg)" },
+      "animation": "cascade",
+      "transition": null,
+      "nav": null,
+      "notes": "If the MVP test fails, polish comes later — fix the investigation loop first. Polish, sound, accessibility, and the English/Hindi text pipeline are Phase 3.",
+      "status": "none"
+    },
+    {
+      "id": "s15",
+      "position": 14,
+      "layout": "timeline",
+      "props": {
+        "kicker": "Roadmap",
+        "title": "Seven phases, each with an exit condition.",
+        "items": [
+          { "time": "0–1", "title": "Pre-production & prototype", "body": "Written case solution; explore one room, collect clues reliably." },
+          { "time": "2", "title": "First complete case", "body": "Apartment, clue logic, interview, board, result screen." },
+          { "time": "3", "title": "Polish & localization", "body": "External testers play without constant guidance." },
+          { "time": "4–5", "title": "Multiplayer foundation", "body": "Sessions, room codes, server-verified results." },
+          { "time": "6–7", "title": "Creator tools", "body": "Scene Builder, then full Mystery Creator." }
+        ]
+      },
+      "background": { "type": "color", "color": "var(--bg)" },
+      "animation": "cascade",
+      "transition": null,
+      "nav": null,
+      "notes": "Engine: UE5 proposed for realistic 3D — validate with a small performance test before committing. No responsible time or cost estimate until the tiny prototype exists.",
+      "status": "none"
+    },
+    {
+      "id": "s16",
+      "position": 15,
+      "layout": "steps",
+      "props": {
+        "kicker": "Immediate next steps",
+        "title": "Start with the truth of the case.",
+        "items": [
+          { "title": "Lock the truth", "body": "What happened to Daniel Reed, who knows what, and why." },
+          { "title": "Build the clue table", "body": "Every clue: location, what it proves, optional or misleading." },
+          { "title": "Map the apartment", "body": "Simple floor plan with marked clue locations." },
+          { "title": "Write the suspects", "body": "Three profiles with timelines and motives." },
+          { "title": "Test on paper", "body": "Someone new plays the logic before any engine work." }
+        ]
+      },
+      "background": { "type": "color", "color": "var(--bg)" },
+      "animation": "cascade",
+      "transition": null,
+      "nav": null,
+      "notes": "Then one tiny engine test: walk, inspect an object, collect a clue, see it in the journal. Only after the core loop works do we expand the world or start multiplayer.",
+      "status": "none"
+    },
+    {
+      "id": "s17",
+      "position": 16,
+      "layout": "cover",
+      "props": {
+        "kicker": "Final vision",
+        "title": "One excellent investigation ==first==.",
+        "subtitle": "Every clue matters. Every statement can be checked. The final answer makes sense. Then: more cases, fair multiplayer, creator tools.",
+        "foot": "CASE ZERO · The Unknown Investigator"
+      },
+      "background": { "type": "color", "color": "var(--bg)" },
+      "animation": "cascade",
+      "transition": null,
+      "nav": null,
+      "notes": "Close on the recommended path: one excellent case, official cases, fair multiplayer, Scene Builder, full player stories last. This protects the idea from becoming too large before it becomes playable.",
+      "status": "none"
+    }
+  ]
+}
