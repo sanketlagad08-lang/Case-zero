@@ -101,5 +101,6 @@ function deckFilePlugin(): Plugin {
 }
 
 export default defineConfig({
+  base: '/Case-zero/',
   plugins: [react(), deckFilePlugin()],
 });
